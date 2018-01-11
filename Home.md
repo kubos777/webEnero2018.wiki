@@ -1,1 +1,1 @@
-Welcome to the webEnero2018 wiki!
+ # ¡Bienvenido al curso de diseño web básico! <p align="center">![web-básico](http://wwwcdn.howdesign.com/wp-content/uploads/HTML5-CSS31.jpg)</p>
