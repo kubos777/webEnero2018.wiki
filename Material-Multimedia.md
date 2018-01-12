@@ -12,5 +12,5 @@ https://youtu.be/lCj0xpkLXE4
 ## ¿Cómo subir tu página web a GitHub Pages?
  https://youtu.be/Bh0iob2CXCY
 
-## Montando nuestra página web usando Filizilla
+## Montando nuestra página web usando FileZilla
 https://youtu.be/tKxHmV1GnF4
