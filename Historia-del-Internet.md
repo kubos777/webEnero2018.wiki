@@ -39,3 +39,32 @@ A partir de entonces Internet comenzó a crecer más rápido que otro medio de c
 * 6 de cada 10 se conectan a través de su teléfono móvil.
 * El mayor uso que tiene el internet en México son compras y búsqueda de productos 9 de cada 10 Mexicanos conectados a Internet revisan una red social.
 * El día que más visitan la red es el viernes.
+
+# ¿Qué es el internet?
+
+## INTERNET
+IP (internet Protocol) es un protocolo de comunicación de datos digitales clasificado funcionalmente en la capa de red según el modelo internacional OSI.
+
+## RED DE DATOS 
+Se denomina red de datos a aquellas infraestructuras que se han diseñado mespecíficamente a la transmisión de información mediante el intercambio de datos y recursos.
+
+## TIPOS DE REDES 
+* Redes Domesticas (LAN)
+* Redes Metropolitanas (MAN)
+* Redes Globales (WAN)
+
+## MEDIOS DE RED
+* Cobre
+* Fibra Óptica
+* Tecnología inalámbrica
+![alt text](https://bandaancha.eu/shadow/story/67w/content/78a/ok39cu/mundo.jpg)
+
+## WWW
+* World Wide Web
+* Es básicamente un medio de comunicación de texto, gráficos y otros objetos multimedia a través de la red
+
+## DIRECCIÓN IP
+Es la dirección que identifica a un dispositivo en la red, siempre y cuando utilice el Internet Protocol
+
+## MAC
+Dirección única de cada dispositivo en la red.
